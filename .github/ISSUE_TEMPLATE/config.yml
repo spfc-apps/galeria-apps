@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Dudas y ayuda
+    url: https://github.com/spfc-apps/galeria-apps/discussions
+    about: Pregunte en el foro de la galería
+  - name: El curso
+    url: https://spfc-apps.github.io/taller-ia/
+    about: El Taller de IA paso a paso, con los prompts

@@ -1,0 +1,60 @@
+name: Ficha de la idea de mi aplicación
+description: Envíela 7 días antes del taller. Los docentes la revisan y le contestan aquí.
+title: "Ficha: [nombre de su aplicación]"
+labels: ["ficha"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Sólo datos inventados.** No escriba aquí nombres, DNI ni datos de pacientes reales.
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre de la aplicación
+      placeholder: "Registro de intervenciones farmacéuticas"
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: 1. El problema
+      description: ¿Qué problema de su trabajo quiere resolver y a quién afecta? En una frase.
+    validations:
+      required: true
+  - type: textarea
+    id: hoy
+    attributes:
+      label: 2. Cómo se hace hoy
+      description: ¿Cómo lo resuelve ahora (papel, Excel, de memoria) y qué le sobra o le falta?
+  - type: textarea
+    id: tabla
+    attributes:
+      label: 3. Su primera tabla
+      description: ¿Qué apuntaría en cada fila? Entre 5 y 8 campos y dos filas de ejemplo con datos inventados.
+    validations:
+      required: true
+  - type: textarea
+    id: regla
+    attributes:
+      label: 4. La regla
+      description: ¿Qué cálculo, regla o alerta aplicaría la app, y de qué fuente sale (ficha técnica, guía, protocolo)?
+  - type: textarea
+    id: asistente
+    attributes:
+      label: 5. El asistente
+      description: ¿Qué le preguntaría sobre sus datos? ¿Le serviría PubMed, efectos adversos, ensayos o nombres normalizados?
+  - type: textarea
+    id: limites
+    attributes:
+      label: 6. Los límites y el éxito
+      description: ¿Qué no debe hacer nunca su app? ¿Cómo sabrá al final del día que ha empezado bien?
+  - type: checkboxes
+    id: preparacion
+    attributes:
+      label: Preparación previa
+      options:
+        - label: Tengo cuenta personal de GitHub con verificación en dos pasos y sus códigos de recuperación guardados
+        - label: He abierto una vez un Codespace de la plantilla y lo he detenido
+        - label: Tengo cuenta en OpenRouter y mi clave guardada en un sitio privado (no la pego aquí)
+        - label: He probado la conexión con la wifi y con los datos del móvil
+        - label: Confirmo que en esta ficha sólo hay datos inventados
